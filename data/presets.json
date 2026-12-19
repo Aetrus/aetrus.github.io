@@ -827,7 +827,7 @@
       "images": [
         {
           "src": "https://raw.githubusercontent.com/Arif-salah/Megumin-Suite/main/Screenshots/banner.png",
-          "alt": "Banner: a brown-haired girl in glasses and a tracksuit reads a book titled \"Megumin Suite V11\" on a bed, beside the title \"Megumin Suite V11\", the word \"Тайна\" and icons for hidden plot twists, one-click model setup, fewer tokens, background worker model and consistent character images.",
+          "alt": "Banner: a brown-haired girl in glasses and a tracksuit reads a book titled \"Megumin Suite V11\" on a bed, beside the title \"Megumin Suite V11\", the word \"\u0422\u0430\u0439\u043d\u0430\" and icons for hidden plot twists, one-click model setup, fewer tokens, background worker model and consistent character images.",
           "from": "creator",
           "href": "https://github.com/Arif-salah/Megumin-Suite#readme",
           "caption": "Megumin Suite V11's README banner"
@@ -1229,15 +1229,15 @@
       "creator": "Friendly-Ad-1996",
       "aka": "Moki",
       "creatorUrl": "https://www.reddit.com/user/Friendly-Ad-1996/",
-      "version": "v4.3.0",
+      "version": "v4.3.2",
       "variants": [
-        "Chrysanthemum 2.0.0",
         "Plum Blossom"
       ],
       "models": [
         "GLM",
         "Kimi",
-        "DeepSeek"
+        "DeepSeek",
+        "Gemma"
       ],
       "style": [
         "Character-driven",
@@ -1247,16 +1247,18 @@
       ],
       "summary": "For character-driven, plot-focused roleplay that gets the model to take initiative instead of stalling. Characters follow their own goals, can lie, and only know what they plausibly would, while your agency is protected. Narrator modes, genre presets, optional anti-slop and better-NPC modules, and relationship, time and status trackers.",
       "notes": [
-        "The list cites v1; the site matched to it is at v4.3.0 with older versions kept.",
+        "The list cites v1; the site matched to it is at v4.3.2 with every older version kept.",
         "Attribution to the site owner Moki is inferred from the name.",
-        "Has an optional companion extension."
+        "4.3.1 rewrote the narrator, genre, dialogue and NPC prompts, lets Brainstorm plan with the chosen narrator, and fixed the tracker examples; 4.3.2 keeps your own persona off the Status Board and Relationship Tracker, which still tracks how others feel about you. Sampler defaults and prompt order are the same as 4.3.0.",
+        "The NSFW toggle and the Jailbreak ship switched on; switch them off for SFW play.",
+        "Has an optional companion extension; version 0.7.7 installs 4.3.2 for you. The simpler sibling Chrysanthemum has its own entry."
       ],
       "home": "https://mokimoko.github.io/pages/presets/white-lotus.html",
       "homeLabel": "Website",
       "confidence": "medium",
       "basedOn": [],
-      "updated": "",
-      "nsfw": false,
+      "updated": "2026-12-17",
+      "nsfw": true,
       "honorable": false,
       "catalogued": true,
       "images": [
@@ -1266,6 +1268,51 @@
           "from": "creator",
           "href": "https://mokimoko.github.io/pages/presets/white-lotus.html",
           "caption": "White Lotus's cover art"
+        }
+      ]
+    },
+    {
+      "slug": "chrysanthemum",
+      "name": "Chrysanthemum",
+      "creator": "Friendly-Ad-1996",
+      "aka": "Moki",
+      "creatorUrl": "https://www.reddit.com/user/Friendly-Ad-1996/",
+      "version": "v3.0.0",
+      "updated": "2026-12-17",
+      "models": [
+        "Kimi",
+        "GLM",
+        "MiMo"
+      ],
+      "style": [
+        "Character-driven",
+        "Characters with agendas",
+        "One-on-one",
+        "Lightweight"
+      ],
+      "summary": "A pared-down sibling of White Lotus for one-on-one roleplay. Most of the rules sit in one Contract: characters chase their own goals, get things wrong, keep secrets, can't read your persona's mind, and don't orbit {{user}}; closeness doesn't make them open up. Speaking Style draws dialogue from the setting and era, and Turn Start keeps third-person past tense and carries the scene on from the last turn. Pick one of four reply lengths. Version 3.0 adds Bad Bad Stop, an optional curb on stock prose habits, lets characters misread or dodge things, and follows your scene direction better.",
+      "notes": [
+        "No Experimental Macro Engine needed. Write for User ships off so you play your own persona; switch it on to have the model write both sides.",
+        "NSFW On and the Jailbreak (written for MiMo 2.5) ship switched on; Guidance prose examples and Bad Bad Stop ship off.",
+        "The 2.0 page says it was tested on Kimi, GLM and MiMo; 3.0 names no models and leaves your provider and model settings alone. 2.0.0 and 1.0.0 stay on the page, and the White Lotus extension 0.7.7 can install 3.0 beside 2.0."
+      ],
+      "home": "https://mokimoko.github.io/pages/presets/chrysanthemum.html",
+      "homeLabel": "Website",
+      "confidence": "medium",
+      "variants": [],
+      "basedOn": [
+        "White Lotus"
+      ],
+      "nsfw": true,
+      "honorable": false,
+      "catalogued": true,
+      "images": [
+        {
+          "src": "https://mokimoko.github.io/images/chrysanthemum.png",
+          "alt": "A long-haired figure in flowing teal robes walks away through a field of golden and white chrysanthemums toward misty mountains and a pagoda, under the title \"Chrysanthemum for SillyTavern\".",
+          "from": "creator",
+          "href": "https://mokimoko.github.io/pages/presets/chrysanthemum.html",
+          "caption": "Chrysanthemum's cover art"
         }
       ]
     },
@@ -1678,7 +1725,7 @@
         },
         {
           "src": "https://i.redd.it/g5ekmbqnuhyh1.png",
-          "alt": "Painterly picture of a barista with a name badge working an espresso machine in a steamy, dim café.",
+          "alt": "Painterly picture of a barista with a name badge working an espresso machine in a steamy, dim caf\u00e9.",
           "from": "creator",
           "href": "https://www.reddit.com/r/SillyTavernAI/comments/1xj092o/preset_dev_retrospective_dice_of_the_lady/",
           "caption": "Art from the creator's retrospective post"
