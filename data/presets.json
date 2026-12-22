@@ -265,14 +265,16 @@
       "name": "Deus Ex Machina",
       "creator": "lsennn",
       "creatorUrl": "https://github.com/lsennn",
-      "version": "v4.0",
-      "updated": "2026-11-18",
+      "version": "v5.0",
+      "updated": "2026-12-20",
       "models": [
         "Claude",
         "Gemini",
         "GLM",
         "Kimi",
         "DeepSeek",
+        "MiMo",
+        "Gemma",
         "Local"
       ],
       "style": [
@@ -281,12 +283,13 @@
         "Cinematic narration",
         "Beginner-friendly"
       ],
-      "summary": "A modular, story-first preset meant to work with nearly any card, narrated by Phi, its Story Master. Modules cover user agency and CYOA choices, story threads, Undercurrents, Meanwhile for off-scene events, Hidden Truths for who knows what, Relationships, Companions who react to the story, and rules against positivity bias, omniscient characters and repetition, with every tracker in one Active Modules tray. Version 4 adds Fate, hidden dice that decide risky actions and make failure cost something, private Diaries for the two characters closest to you, New Faces cards for each new character with Pinned Cards to keep them through summaries, a Gore and Violence pick, Dark Portrayals, Phi's Take in the Scene Plan, and replies that repair their own broken tags.",
+      "summary": "A modular, story-first preset meant to work with nearly any card, narrated by Phi, its Story Master. Modules cover user agency and CYOA choices, story threads, Undercurrents, Meanwhile for off-scene events, Hidden Truths, Relationships, Companions who react to the story, Fate's hidden dice, Diaries and New Faces cards, with every tracker in one Active Modules tray. Version 5 adds Continuity, which tracks the room, deadlines and who caught which cue every turn; Foreshadowing for slow-burn twists; Sage notes on characters and the world, tucked into phrases of the prose; a three-act Story Outline from Novella to Saga; built-in Memory that records or summarizes older turns; Day, Twilight and Day-Night paper themes; inline thought chips; a Narration Density pick; a pronoun pick for your persona; a new Companion, Rho; and a prompt order that lets providers cache most of the prompt.",
       "notes": [
         "Needs SillyTavern 1.18.0 or later with the experimental macro engine on (the default since 1.17); if it is off, a card in the chat says how to switch it on.",
         "Allow the embedded regex scripts when SillyTavern asks on import; they also come as a separate file. Tavo and Lumiverse versions are offered too.",
-        "Fate, Diaries, New Faces, Dark Portrayals and every Adult and Gore pick ship off. Content Policy ships on, so violence or sex that a scene holds is written in full unless you pick Nothing Graphic.",
-        "Download V4 from the creator's site, which also has setup for each model and the full release notes; V3 and older stay in the GitHub repo."
+        "Reasoning has to be off or at its lowest setting, except on GLM 5.3 and 5.4 (low) and Gemini 4 Argon (the Thinking fallback). The creator recommends Opus 4.6, Gemini 3.7 Flash, GLM 5.2 to 5.4, DeepSeek V4 Pro 0813 and Gemma 4 31b.",
+        "Fate, Foreshadowing, Sage, Story Outline, Memory, Diaries, New Faces, Dark Portrayals, the Hard Jailbreak and every Adult and Gore pick ship off; Continuity ships on. Content Policy ships on, so violence or sex that a scene holds is written in full unless you pick Nothing Explicit or Nothing Graphic.",
+        "Download V5 from the creator's site, which also has setup for each model and the full release notes; V4 and older stay in the GitHub repo."
       ],
       "home": "https://lsennn.github.io/deus-ex-machina/#letter",
       "homeLabel": "Website",
@@ -299,32 +302,32 @@
       "confidence": "high",
       "images": [
         {
-          "src": "https://raw.githubusercontent.com/lsennn/Deus-ex-machina/main/assets/covers/DEUS%20EX%20MACHINA%20V4%20cover.png",
-          "alt": "Anime-style blue-haired woman in a white coat reading a book as she walks across a mirror-flat salt plain under the Milky Way, beside the title \"Deus Ex Machina V4\".",
+          "src": "https://raw.githubusercontent.com/lsennn/Deus-ex-machina/main/assets/covers/DEUS%20EX%20MACHINA%20V5%20cover.png",
+          "alt": "Three anime-style figures in matching pale jackets with harness straps, a red-haired man, a blue-haired woman and an orange-haired woman, looking up at green and violet northern lights over snowy pines, under the title \"Deus Ex Machina V5\".",
           "from": "creator",
           "href": "https://github.com/lsennn/Deus-ex-machina#readme",
-          "caption": "DEUS EX MACHINA V4's cover art"
+          "caption": "DEUS EX MACHINA V5's cover art"
         },
         {
-          "src": "https://raw.githubusercontent.com/lsennn/Deus-ex-machina/main/assets/v4.demo.1.png",
-          "alt": "A starry tracker card reading 03:52 AM aboard a ship's stasis bay, story text with each speaker's dialogue in its own colour, and a small Fate note underneath: rolled 93, needed under 60, failed.",
+          "src": "https://raw.githubusercontent.com/lsennn/Deus-ex-machina/main/assets/v5.demo2.png",
+          "alt": "A whole reply on dark paper: a folded Scene Plan, a rainy-night tracker reading 09:30 PM in a manor's treatment bay, story text with a \"Sinann keeps a thought\" chip, coloured dialogue, an opened Sage note on household shrines, and the collapsed Active Modules tray with a row of module icons.",
           "from": "creator",
           "href": "https://github.com/lsennn/Deus-ex-machina#readme",
-          "caption": "The scene tracker, the story and a failed Fate roll, from the README"
+          "caption": "A V5 reply on the Night Folio page, with a thought chip and a Sage note"
         },
         {
-          "src": "https://raw.githubusercontent.com/lsennn/Deus-ex-machina/main/assets/v4.demo.2.png",
-          "alt": "A New Faces card titled \"the stranger from the pod\", listing the character's name, appearance, background, personality, speech, goal and skills, with a copy button for Pinned Cards.",
+          "src": "https://raw.githubusercontent.com/lsennn/Deus-ex-machina/main/assets/v5.demo1.png",
+          "alt": "The opened Scene Plan: Phi's Take as a quote, a four-step Prose Plan timeline, an Undercurrents row, and Reading the Room with Context, Subtext, Diaries and Story Outline checks.",
           "from": "creator",
           "href": "https://github.com/lsennn/Deus-ex-machina#readme",
-          "caption": "A New Faces character card"
+          "caption": "The redesigned Scene Plan"
         },
         {
-          "src": "https://raw.githubusercontent.com/lsennn/Deus-ex-machina/main/assets/v4.demo.3.png",
-          "alt": "The \"DEM Active Modules\" tray with All, Characters, Threads and Diaries tabs, open on Characters: each character's physical state, clothes, mental state and location, and a bond meter.",
+          "src": "https://raw.githubusercontent.com/lsennn/Deus-ex-machina/main/assets/v5.demo3.png",
+          "alt": "The DEM Active Modules tray open on its Continuity tab, listing the room's layout under Stage, open questions and objects under Active, and the cues a character caught under Reads, with the tray's tabs down the right edge.",
           "from": "creator",
           "href": "https://github.com/lsennn/Deus-ex-machina#readme",
-          "caption": "The Active Modules tray, Characters tab"
+          "caption": "Continuity in the Active Modules tray"
         },
         {
           "src": "https://raw.githubusercontent.com/lsennn/Deus-ex-machina/main/assets/companions.png",
@@ -827,7 +830,7 @@
       "images": [
         {
           "src": "https://raw.githubusercontent.com/Arif-salah/Megumin-Suite/main/Screenshots/banner.png",
-          "alt": "Banner: a brown-haired girl in glasses and a tracksuit reads a book titled \"Megumin Suite V11\" on a bed, beside the title \"Megumin Suite V11\", the word \"\u0422\u0430\u0439\u043d\u0430\" and icons for hidden plot twists, one-click model setup, fewer tokens, background worker model and consistent character images.",
+          "alt": "Banner: a brown-haired girl in glasses and a tracksuit reads a book titled \"Megumin Suite V11\" on a bed, beside the title \"Megumin Suite V11\", the word \"Тайна\" and icons for hidden plot twists, one-click model setup, fewer tokens, background worker model and consistent character images.",
           "from": "creator",
           "href": "https://github.com/Arif-salah/Megumin-Suite#readme",
           "caption": "Megumin Suite V11's README banner"
@@ -1120,33 +1123,36 @@
       "name": "Writer's Block",
       "creator": "Deiomo",
       "creatorUrl": "https://deiomo.github.io/",
-      "version": "Unlimited v4",
+      "version": "Unlimited V5",
       "variants": [
         "Writer's Block 5",
-        "Local Version (by ReaZr)"
+        "Local Version (by ReaZr, older)"
       ],
       "models": [
         "GLM",
         "Claude",
-        "Kimi"
+        "Kimi",
+        "Gemma"
       ],
       "style": [
         "Highly modular",
         "Director and co-writing modes",
+        "Build-your-own narrator",
         "Tone mixing",
         "Custom reasoning"
       ],
-      "summary": "A large, toggle-driven preset for roleplay and co-writing. Always-on writing rules sit underneath; on top you switch on narrative modes (Roleplay, Director, Active Persona), how hard the plot pushes, 30+ combinable tones, and controls for rhythm, POV, tense, length and violence. Includes trackers, a brainstormer, trope spotter and plot-thread tracker. v4 trims most of its prompts and adds vocabulary levels on the CEFR scale, an exposition style (Organic, Narrator Asides, Diegetic), a protagonist's luck setting from Charmed to Murphy's Law, and optional choices at the end of each reply.",
+      "summary": "A large, toggle-driven preset for roleplay and co-writing. Always-on writing rules sit underneath; on top you pick a narrative mode (Roleplay, Director, Active Persona), how hard the plot pushes, and controls for rhythm, POV, tense, length, vocabulary level, exposition, luck and violence, with trackers, a brainstormer, a trope spotter and a plot-thread tracker. V5 splits tone in two: more than 25 story and world tones you can stack, and a narrator personality that you either build from traits or take ready-made (Paige, Sola, Hana, Xavier Renegade Angel or a joking Hawaiian uncle). It also adds plain, literary and purple vocabulary styles beside the CEFR levels, and a Director version of the end-of-reply choices.",
       "notes": [
-        "The Unlimited line keeps the universal rules from Writer's Block 5. v4 was uploaded on December 6 and replaced the v3 file; its change notes are in the creator's Reddit post, and the README still describes earlier versions.",
+        "The Unlimited line keeps the universal rules from Writer's Block 5. V5 was uploaded on December 19 and replaced the v4 file; its full change notes and narrator examples are in the creator's Reddit post.",
         "The README recommends GLM 5.0 to 5.3, Claude Opus 4.6, Longcat 2.0, Gemma 4 31b and Kimi 2.5, which it says can overthink.",
-        "The Allow Explicit Content toggle ships switched on (the sexual flavour picks ship off), so switch it off for a SFW story."
+        "V5 ships with nearly every pick off, the narrative mode and explicit content included, so choose a mode and your tones before the first message; the jailbreak options ship off too.",
+        "ReaZr's Local Version is still in the repo but is now marked as old."
       ],
       "home": "https://github.com/deiomo/Writer-s-Block-Unlimited",
       "homeLabel": "GitHub",
       "basedOn": [],
-      "updated": "2026-12-06",
-      "nsfw": true,
+      "updated": "2026-12-19",
+      "nsfw": false,
       "aka": "",
       "honorable": false,
       "catalogued": true,
@@ -1366,6 +1372,56 @@
           "from": "creator",
           "href": "https://coz-rp.github.io/",
           "caption": "Hero art from the Worldhopper site"
+        }
+      ]
+    },
+    {
+      "slug": "outrider",
+      "name": "Outrider",
+      "creator": "goonerpos",
+      "aka": "Coz",
+      "creatorUrl": "https://www.reddit.com/user/goonerpos/",
+      "version": "v1.1",
+      "updated": "2026-12-20",
+      "variants": [
+        "Outrider Heavy",
+        "Outrider Mistral"
+      ],
+      "models": [
+        "Local",
+        "Gemma",
+        "Mistral",
+        "Qwen",
+        "DeepSeek"
+      ],
+      "style": [
+        "Local models",
+        "Small prompt",
+        "No reasoning",
+        "Cache-friendly"
+      ],
+      "nsfw": true,
+      "summary": "Small roleplay presets for models you run yourself, from Worldhopper's creator. Outrider is about 930 tokens, for Gemma 4 12B and other small and mid-size models or any model at short context; Outrider Heavy is about 4,000 tokens, for Gemma 4 31B, 26B-A4B and their finetunes at 16K context or more, and also works well on cheaper cloud models such as DeepSeek; Outrider Mistral is the small preset at Mistral's settings. Nothing before the chat changes between replies, so a local backend only reads your new message, and no rule needs the model to think. Replies are plain narration and dialogue, with no trackers or boxes. 1.1 comes for Text Completion and Chat Completion and adds Tack, an optional extension that sets up templates, context and the right preset for your model in one click and puts the story switches on buttons.",
+      "notes": [
+        "Each Text Completion preset is one Master Import file with its own sampler settings; Outrider Mistral is Text Completion only. A Quick Reply set adds a Story button for reply length, POV, tense and inner thoughts.",
+        "The creator tested it on Gemma 4 31B, 12B and 26B-A4B, three Gemma 4 finetunes and Mistral Small 3.2 24B on KoboldCpp at 16K context, and on DeepSeek, Mistral and Claude in the cloud. The site's table also lists Gemma 4 E4B, Mistral Nemo 12B, Llama 3.1 8B and two Qwen models.",
+        "Explicit wording is sent only once one of your last three messages is sexual, and Heavy's Chat Completion build ships with its Adult content pick and Explicit Prose on. There are no jailbreaks, so a model that refuses will still refuse.",
+        "Tack (0.5.1) installs from github.com/Coz-rp/SillyTavern-Tack and works with other presets too; coming from 1.0, its Setup can update the presets and keep your toggles.",
+        "Published under the name Coz on the same site as Worldhopper; the site is labelled 18+. Outrider is public domain."
+      ],
+      "home": "https://coz-rp.github.io/#outrider",
+      "homeLabel": "Website",
+      "confidence": "medium",
+      "basedOn": [],
+      "honorable": false,
+      "catalogued": true,
+      "images": [
+        {
+          "src": "https://coz-rp.github.io/img/outrider-coz.webp",
+          "alt": "Full-length drawing of a winking, grinning girl with blonde horse ears and a long blonde tail, in a white-and-gold sleeveless jacket, pleated skirt, white thigh-high stockings and lace-up boots, making a V sign beside her eye.",
+          "from": "creator",
+          "href": "https://coz-rp.github.io/",
+          "caption": "Art from the Outrider section of the site"
         }
       ]
     },
@@ -1725,7 +1781,7 @@
         },
         {
           "src": "https://i.redd.it/g5ekmbqnuhyh1.png",
-          "alt": "Painterly picture of a barista with a name badge working an espresso machine in a steamy, dim caf\u00e9.",
+          "alt": "Painterly picture of a barista with a name badge working an espresso machine in a steamy, dim café.",
           "from": "creator",
           "href": "https://www.reddit.com/r/SillyTavernAI/comments/1xj092o/preset_dev_retrospective_dice_of_the_lady/",
           "caption": "Art from the creator's retrospective post"
